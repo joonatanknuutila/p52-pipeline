@@ -1,0 +1,14 @@
+{
+  "name": "caption-engine",
+  "version": "1.0.0",
+  "description": "Audio transcription to captioned + animated video pipeline",
+  "main": "caption.js",
+  "scripts": {
+    "start": "node caption.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "compromise": "^14.15.0",
+    "minimist": "^1.2.8"
+  }
+}
